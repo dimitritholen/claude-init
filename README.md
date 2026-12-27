@@ -1,3 +1,5 @@
+> **Archived.** Built in August 2025, in one day, as a command-line tool that analyses a codebase and generates Claude Code agents, commands and rules for it. It is tied to the Claude Sonnet 4 and Opus 4 model versions of that time and to the setup format before plugins and Skills. No longer maintained.
+
 # claude-init
 
 Generate personalized Claude Code agents, commands, and rules based on your codebase and experience level.
